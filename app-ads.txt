@@ -1,0 +1,2 @@
+# Nach dem Anlegen in AdMob: pub-XXXXXXXXXXXXXXXX durch deine Publisher-ID ersetzen (AdMob → Einstellungen → Kontoinformationen)
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
